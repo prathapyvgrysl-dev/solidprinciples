@@ -1,19 +1,13 @@
-package com.solidprinciples.liskovsubprinc.before;
+package com.solidprinciples.liskovsubprinc.after;
 
-public class WhatsApp extends SocialMedia{
-
+public class WhatsApp implements SocialMedia,SocialVideoCallManager{
     @Override
     public void chatWithFriend() {
 
     }
 
     @Override
-    public void publishPost(Object post) {
-     // Not supported  ..Not applicable
-    }
-
-    @Override
-    public void sendPhotsAndVideos() {
+    public void sendPhotosAndVideos() {
 
     }
 

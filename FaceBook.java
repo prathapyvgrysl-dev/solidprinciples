@@ -1,18 +1,18 @@
-package com.solidprinciples.liskovsubprinc.before;
+package com.solidprinciples.liskovsubprinc.after;
 
-public class FaceBook extends SocialMedia{
-    @Override
-    public void chatWithFriend() {
-
-    }
-
+public class FaceBook implements SocialMedia,PostMediaManager,SocialVideoCallManager{
     @Override
     public void publishPost(Object post) {
 
     }
 
     @Override
-    public void sendPhotsAndVideos() {
+    public void chatWithFriend() {
+
+    }
+
+    @Override
+    public void sendPhotosAndVideos() {
 
     }
 

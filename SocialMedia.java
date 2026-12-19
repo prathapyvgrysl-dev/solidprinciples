@@ -1,18 +1,10 @@
-package com.solidprinciples.liskovsubprinc.before;
+package com.solidprinciples.liskovsubprinc.after;
 
-public abstract class SocialMedia {
+public interface SocialMedia {
 
-    // Supports WhatsApp, FaceBook and Instagram
-    public abstract void chatWithFriend();
+    public void chatWithFriend();
 
-    // Supports  FaceBook and Instagram
-    public abstract void publishPost(Object post);
-
-    // Supports WhatsApp, FaceBook and Instagram
-    public abstract void sendPhotsAndVideos();
-
-    // Supports WhatsApp, FaceBook
-    public abstract void groupVideoCall(String... users);
+    public void sendPhotosAndVideos();
 
 
 }

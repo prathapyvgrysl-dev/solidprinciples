@@ -1,7 +1,10 @@
-package com.solidprinciples.liskovsubprinc.before;
+package com.solidprinciples.liskovsubprinc.after;
 
-public class Instagram extends SocialMedia{
+public class Instagram implements SocialMedia,PostMediaManager{
+    @Override
+    public void publishPost(Object post) {
 
+    }
 
     @Override
     public void chatWithFriend() {
@@ -9,17 +12,7 @@ public class Instagram extends SocialMedia{
     }
 
     @Override
-    public void publishPost(Object post) {
+    public void sendPhotosAndVideos() {
 
-    }
-
-    @Override
-    public void sendPhotsAndVideos() {
-
-    }
-
-    @Override
-    public void groupVideoCall(String... users) {
-      // Not supports ...Not Applicable.
     }
 }
