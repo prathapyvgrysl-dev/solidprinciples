@@ -1,17 +1,10 @@
-package com.solidprinciples.opencloseprinciple.before;
+package com.solidprinciples.opencloseprinciple.after;
 
-public class NotificationService {
+public interface NotificationService {
 
+    public void sendOTP(String medium);
 
-    public void sendOTP(String medium)
-    {
-        if(medium.equals("email")){
-
-        }else if(medium.equals("sms")){
-
-        }
-    }
-
+    public void sendTransactionReport(String medium);
 
 
 }
