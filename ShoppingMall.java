@@ -1,37 +1,39 @@
-package com.solidprinciples.dependencyinveprinc.before;
+package com.solidprinciples.dependencyinveprinc.after;
+
+import com.solidprinciples.dependencyinveprinc.after.CreditCard;
+import com.solidprinciples.dependencyinveprinc.after.DebitCard;
 
 public class ShoppingMall {
 
-    private DebitCard debitCard;
+    private BankCard bankCard;
 
-    private CreditCard creditCard;
 
-    public ShoppingMall(DebitCard debitCard)
+
+    public ShoppingMall(BankCard bankCard)
     {
-        this.debitCard=debitCard;
+        this.bankCard=bankCard;
     }
 
     public void doPurchaseSomething(long amount)
     {
-     debitCard.doTransaction(amount);
+        bankCard.doTransaction(amount);
     }
 
 
-     public static void main(String args[])
-     {
+    public static void main(String args[])
+    {
 
-         DebitCard debitCard = new DebitCard();
-         CreditCard creditCard = new CreditCard();
+         BankCard bankCard = new DebitCard();
 
-       ShoppingMall mall = new ShoppingMall(debitCard);  // debit card
+        ShoppingMall mall = new ShoppingMall(bankCard);  // debit card
 
-         mall.doPurchaseSomething(5000);
+        mall.doPurchaseSomething(5000);
 
-       //  ShoppingMall mall1 = new ShoppingMall(creditCard);  // credit card
-
+        //  ShoppingMall mall1 = new ShoppingMall(creditCard);  // credit card
 
 
-     }
+
+    }
 
 
 

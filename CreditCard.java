@@ -1,11 +1,8 @@
-package com.solidprinciples.dependencyinveprinc.before;
+package com.solidprinciples.dependencyinveprinc.after;
 
-public class CreditCard {
+public class CreditCard implements BankCard{
+    @Override
+    public void doTransaction(long amount) {
 
-    public void doTransaction(long amount)
-    {
-      System.out.println(" payment using credit card");
     }
-
-
 }

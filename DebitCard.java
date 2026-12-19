@@ -1,10 +1,11 @@
-package com.solidprinciples.dependencyinveprinc.before;
+package com.solidprinciples.dependencyinveprinc.after;
 
-public class DebitCard {
+public class DebitCard implements BankCard{
 
-    public void doTransaction(long amount)
-    {
-        System.out.println("payment using Debit Card");
+
+    @Override
+    public void doTransaction(long amount) {
+
     }
 
 
