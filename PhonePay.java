@@ -1,4 +1,4 @@
-package com.solidprinciples.intersegreprinc.before;
+package com.solidprinciples.intersegreprinc.after;
 
 public class PhonePay implements UPIPayments{
 
@@ -10,11 +10,6 @@ public class PhonePay implements UPIPayments{
     @Override
     public void getScratchCard() {
 
-    }
-
-    @Override
-    public void getCashBackAsCreditBalance() {
-        // Not applicable for PhonePay
     }
 
 

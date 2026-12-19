@@ -1,6 +1,10 @@
-package com.solidprinciples.intersegreprinc.before;
+package com.solidprinciples.intersegreprinc.after;
 
-public class GooglePay implements UPIPayments{
+public class GooglePay implements UPIPayments,CashBackManager{
+    @Override
+    public void getCachBackAsCreditBalance() {
+
+    }
 
     @Override
     public void payMoney() {
@@ -11,11 +15,4 @@ public class GooglePay implements UPIPayments{
     public void getScratchCard() {
 
     }
-
-    @Override
-    public void getCashBackAsCreditBalance() {
-
-    }
-
-
 }

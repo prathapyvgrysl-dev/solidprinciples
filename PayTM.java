@@ -1,8 +1,6 @@
-package com.solidprinciples.intersegreprinc.before;
+package com.solidprinciples.intersegreprinc.after;
 
-public class PayTM  implements UPIPayments{
-
-
+public class PayTM implements UPIPayments{
     @Override
     public void payMoney() {
 
@@ -12,11 +10,4 @@ public class PayTM  implements UPIPayments{
     public void getScratchCard() {
 
     }
-
-    @Override
-    public void getCashBackAsCreditBalance() {
-           // Not Applicable for PayTM
-    }
-
-
 }
